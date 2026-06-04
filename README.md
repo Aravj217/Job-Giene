@@ -199,6 +199,15 @@ Through this project, I strengthened my expertise in:
 * Scalable Web Applications
 
 
+
+## 🌐 Deployment
+
+The application is deployed on Render and can be accessed here:
+
+👉 https://job-giene.onrender.com
+
+---
+
 ## 📄 License
 
 This project is licensed under the MIT License.
